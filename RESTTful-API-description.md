@@ -134,11 +134,11 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 This API is an advanced representation of a geo-insights API which provides advanced filtering and different analysis for businesses and places. It is a pure REST without hypermedia controls. The target of this API are mostly businesses and places(restaurants, parks, hospitals, etc.)
 The similarity of it to our project is the location based insights.
+
 The API has detailed documentations and it supports a request containing a circle with radius or a custom polygon, it also includes different filters as mentioned.
+
 a simple request is shown as below:
-
-
-``` REST
+``` powershell
 curl --location 'https://areainsights.googleapis.com/v1:computeInsights' \
 --header 'X-Goog-Api-Key: API_KEY' \
 --header 'Content-Type: application/json' \
