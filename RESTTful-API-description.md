@@ -66,7 +66,6 @@ and manages insights efficiently. The submitted message will be aggregated and g
 specific algorithms to decide whether and how to be displayed on map.People don't have to log in to view the insights 
 on map, but only logged-in users are able to submit/ delete/ comment/ report error on insights.
 Main features for the API are listed below:
-- insights management:
 - Submit insight
 - Delete insight
 - Advanced search for insights
