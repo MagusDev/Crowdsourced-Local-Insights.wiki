@@ -60,8 +60,6 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
-
 The CrowdSourced Local Insights API offers functionalities for people to submit insights with locations on map,
 and also retrieve insights submitted by other people on map. This API makes use of crowed sourcing method
 and manages insights efficiently. The submitted message will be aggregated and go through 
@@ -114,8 +112,6 @@ This section is important because it outlines the concepts that you will later i
 </details>
 
 ---
-
-:pencil2: *Write your text here and draw the diagram*
 
 The API permits users add/retrieve insights on map. 
 - ### Insight Entity
