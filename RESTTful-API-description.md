@@ -228,7 +228,19 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+### Use Case 1 (Basic human interface)
+The first use case of the API is to provide a user client to show nearby insights on the map and also be able to leave messages at the current location. The user can have access to a shared experience of the other people going to a place and also read recommendations, tips or reviews of a place. 
+
+The difference of this client with a conventional map applications is that it is more localized and for that it doesn't focus on businesses but the human experiences itself.
+
+### Use Case 2 (Local recommendation service)
+The data provided with our API can be used in recommendation services, when a user enters an area they can ask a recommendation application about possible activities and our API will provide the local data to the application and they can run some NLP analysis on the data to do recommendations.
+
+### Use case 3 (AR physical geo-based tutorials/puzzles)
+As a more advanced case for this API use, users can combine a set of messages to provide area wide puzzles or tutorials and it can be represented in AR (needs modification to acquired data and additional hypermedia controls).
+
+### Use case 4 (Local Crowdsourced News Platform)
+A crowdsourced verification system can be added to the API (additional endpoints/hypermedia controls) to verify people stories and provide access to local news around a city or large area. This could provide useful in critical situations (for example pandemic, crime, natural disasters) where news agencies couldn't provide real-time coverage over event of wide area. 
 
 
 
@@ -250,7 +262,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-## Google Places Insights API
+### Google Places Insights API
 [link](https://developers.google.com/maps/documentation/places-insights/overview)
 
 This API is an advanced representation of a geo-insights API which provides advanced filtering and different analysis for businesses and places. It is a pure REST without hypermedia controls. The target of this API are mostly businesses and places(restaurants, parks, hospitals, etc.)
@@ -281,19 +293,19 @@ A client which uses this API is Google maps application.
 Also in our research we found that Health map also sends requests to google maps API.
 
 
-## OpenStreetMap API
+### OpenStreetMap API
 [link](https://wiki.openstreetmap.org/wiki/API)
 
 This is a pure REST API which provides users with geographical data as nodes, ways and relations. Users can filter data using bounding box queries and also can edit data using CRUD endpoints. The API also provides users with version log of each element.
 
 A use case for this API is [MapQuest](https://www.mapquest.com/) which uses the OSM data for its interface.
 
-## Health Map
+### Health Map
 [link](https://www.healthmap.org/en/)
 
 This is a location based crisis website that the was close to a potential use case of our project, However, after further analysis we found that it does not provide an actual API related to our project. The API just uses news sources and maps them to location.
 
-## FixMyStreet API
+### FixMyStreet API
 [link](https://www.fixmystreet.com/)
 
 This website uses location-based reports for street related problems (Like paving slabs or street lighting), it uses Open311 standards and is a hypermedia REST (with ability to change the state of reports). This is also a potential use case for our API but with an specific standard for governmental report.
