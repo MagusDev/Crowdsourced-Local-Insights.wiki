@@ -129,7 +129,19 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+## Google Places Insights API
+[link](https://developers.google.com/maps/documentation/places-insights/overview)
+This API is an advanced representation of a geo-insights API which provides advanced filtering and different analysis for businesses and places. It is a pure REST without hypermedia controls. The target of this API are mostly businesses and places(restaurants, parks, hospitals, etc.)
+The similarity of it to our project is the location based insights.
+
+
+## Health Map
+[link](https://www.healthmap.org/en/)
+This is a location based crisis website that the was close to a potential use case of our project, However, after further analysis we found that it does not provide an actual API related to our project. The API just uses news sources and maps them to location.
+
+## FixMyStreet API
+[link](https://www.fixmystreet.com/)
+This website uses location-based reports for street related problems (Like paving slabs or street lighting), it uses Open311 standards and is a hypermedia REST (with ability to change the state of reports). This is also a potential use case for our API but with an specific standard for governmental report.
 
 ---
 
