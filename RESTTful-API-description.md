@@ -133,7 +133,19 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+## Use Case 1 (Basic human interface)
+The first use case of the API is to provide a user client to show nearby insights on the map and also be able to leave messages at the current location. The user can have access to a shared experience of the other people going to a place and also read recommendations, tips or reviews of a place. 
+
+The difference of this client with a conventional map applications is that it is more localized and for that it doesn't focus on businesses but the human experiences itself.
+
+## Use Case 2 (Local recommendation service)
+The data provided with our API can be used in recommendation services, when a user enters an area they can ask a recommendation application about possible activities and our API will provide the local data to the application and they can run some NLP analysis on the data to do recommendations.
+
+## Use case 3 (AR physical geo-based tutorials/puzzles)
+As a more advanced case for this API use, users can combine a set of messages to provide area wide puzzles or tutorials and it can be represented in AR (needs modification to acquired data and additional hypermedia controls).
+
+## Use case 4 (Local Crowdsourced News Platform)
+A crowdsourced verification system can be added to the API (additional endpoints/hypermedia controls) to verify people stories and provide access to local news around a city or large area. This could provide useful in critical situations (for example pandemic, crime, natural disasters) where news agencies couldn't provide real-time coverage over event of wide area. 
 
 
 
