@@ -62,6 +62,32 @@ A really short version of an overview for the RESTful Web API could be:
 
 :pencil2: *Write your description here*
 
+The CrowdSourced Local Insights API offers functionalities for people to submit insights with locations on map,
+and also retrieve insights submitted by other people on map. This API makes use of crowed sourcing method
+and manages insights efficiently. The submitted message will be aggregated and go through 
+specific algorithms to decide whether and how to be displayed on map.People don't have to log in to view the insights 
+on map, but only logged-in users are able to submit/ delete/ comment/ report error on insights.
+Main features for the API are listed below:
+- insights management:
+- Submit insight
+- Delete insight
+- Advanced search for insights
+- Comments on insight, 
+- reporting fake on insight,
+- Flag outdated insights
+- Notifications to users
+- Individual submission history
+- Submission details
+
+The API could exist as part of: 
+- City Street Fix system: User can report an issue on specific location, for e.g. a traffic light is broken, and the 
+related department could be contacted and fix this then.
+- Global health map system : User can report Covid 19 cases and check rela time news related to it. Also report fake 
+news on the map
+- Service review system: User can add a service on the map, for example a newly opened restaurant, and later collect
+rating from people's comment.
+
+
 ---
 
 
