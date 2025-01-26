@@ -154,10 +154,11 @@ curl --location 'https://areainsights.googleapis.com/v1:computeInsights' \
     "typeFilter": { "includedTypes": "restaurant" }
   }
 }'
+```
 
 A client which uses this API is Google maps application.
 Also in our research we found that Health map also sends requests to google maps API.
-```
+
 
 ## OpenStreetMap API
 [link](https://wiki.openstreetmap.org/wiki/API)
