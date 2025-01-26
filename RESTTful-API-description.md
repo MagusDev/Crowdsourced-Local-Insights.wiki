@@ -161,6 +161,37 @@ The purpose of this task is to get more familiar with what an API is. This will 
 This API is an advanced representation of a geo-insights API which provides advanced filtering and different analysis for businesses and places. It is a pure REST without hypermedia controls. The target of this API are mostly businesses and places(restaurants, parks, hospitals, etc.)
 The similarity of it to our project is the location based insights.
 
+The API has detailed documentations and it supports a request containing a circle with radius or a custom polygon, it also includes different filters as mentioned.
+
+a simple request is shown as below:
+``` powershell
+curl --location 'https://areainsights.googleapis.com/v1:computeInsights' \
+--header 'X-Goog-Api-Key: API_KEY' \
+--header 'Content-Type: application/json' \
+--data '{
+  "insights": ["INSIGHT_COUNT", "INSIGHT_PLACES"],
+  "filter": {
+    "locationFilter": {
+      "circle": {
+        "latLng": { "latitude": 51.508, "longitude": -0.128},
+        "radius": 200
+      }
+    },
+    "typeFilter": { "includedTypes": "restaurant" }
+  }
+}'
+```
+
+A client which uses this API is Google maps application.
+Also in our research we found that Health map also sends requests to google maps API.
+
+
+## OpenStreetMap API
+[link](https://wiki.openstreetmap.org/wiki/API)
+
+This is a pure REST API which provides users with geographical data as nodes, ways and relations. Users can filter data using bounding box queries and also can edit data using CRUD endpoints. The API also provides users with version log of each element.
+
+A use case for this API is [MapQuest](https://www.mapquest.com/) which uses the OSM data for its interface.
 
 ## Health Map
 [link](https://www.healthmap.org/en/)
