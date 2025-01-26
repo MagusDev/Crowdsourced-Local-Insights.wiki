@@ -154,8 +154,17 @@ curl --location 'https://areainsights.googleapis.com/v1:computeInsights' \
     "typeFilter": { "includedTypes": "restaurant" }
   }
 }'
+
+A client which uses this API is Google maps application.
+Also in our research we found that Health map also sends requests to google maps API.
 ```
 
+## OpenStreetMap API
+[link](https://wiki.openstreetmap.org/wiki/API)
+
+This is a pure REST API which provides users with geographical data as nodes, ways and relations. Users can filter data using bounding box queries and also can edit data using CRUD endpoints. The API also provides users with version log of each element.
+
+A use case for this API is [MapQuest](https://www.mapquest.com/) which uses the OSM data for its interface.
 
 ## Health Map
 [link](https://www.healthmap.org/en/)
