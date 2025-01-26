@@ -81,7 +81,7 @@ The API could exist as part of:
 related department could be contacted and fix this then.
 - Global health map system : User can report Covid 19 cases and check rela time news related to it. Also report fake 
 news on the map
-- Service review system: User can add a service on the map, for example a newly opened restaurant, and later collect
+- Localized Experience Sharing: User can add a service on the map, for example a newly opened restaurant, and later collect
 rating from people's comment.
 
 
@@ -223,7 +223,7 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-### Use Case 1 (Basic human interface)
+### Use Case 1 (Localized Experience Sharing)
 The first use case of the API is to provide a user client to show nearby insights on the map and also be able to leave messages at the current location. The user can have access to a shared experience of the other people going to a place and also read recommendations, tips or reviews of a place. 
 
 The difference of this client with a conventional map applications is that it is more localized and for that it doesn't focus on businesses but the human experiences itself.
