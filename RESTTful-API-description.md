@@ -206,7 +206,7 @@ The is is the report id, insight_id indicates the insight user reported, reporte
 the user, report type is an enum, in this case it's value is "OUTDATED"
 
 ### Key Concepts and Relations Diagram
-![img.png](img.png)
+![alt text](uploads/448d6edbd82d4784e9aff04dcbb1c60c/api_diagram.png)
 ---
 
 ## API uses

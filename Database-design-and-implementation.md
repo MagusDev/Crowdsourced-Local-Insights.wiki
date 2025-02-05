@@ -140,6 +140,7 @@ This model includes the information about the feedback and connection to the ins
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
+![alt text](uploads/448d6edbd82d4784e9aff04dcbb1c60c/E-R_diagram.png)
 
 ---
 
