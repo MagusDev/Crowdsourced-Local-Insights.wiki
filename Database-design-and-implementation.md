@@ -181,8 +181,8 @@ This model includes the information about the feedback and connection to the ins
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Database design|Everyone together|4h| 
+|Use table implementation|Touko|1.5h| 
+|Final checks|Touko|0.5h| 
 |||| 
 |||| 
