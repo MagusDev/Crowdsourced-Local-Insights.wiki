@@ -54,10 +54,14 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
-|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|            Resource name             |                     Resource url                     | Resource description | Supported Methods | Implemented |
+| :----------------------------------: | :--------------------------------------------------: | :------------------: | :---------------: | :---------: |
+|           User Collection            |                    geodata/users                     |                      |                   |             |
+|              User Item               |              geodata/users/<user:user>               |                      |                   |             |
+| Insights Collection by Various Users |              geodata/users/VU/insights               |                      |                   |             |
+|   Insights Collection by User Item   |          geodata/users/<user:user>/insights          |                      |                   |             |
+|      Insight Item by User Item       | geodata/users/<user:user>/insights/<insight:insight> |                      |                   |             |
+
 
 ---
 
