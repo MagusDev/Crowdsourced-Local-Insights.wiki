@@ -238,8 +238,8 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Planning together|Everyone|1.5h| 
+|Modifying project structure and creating resources|Touko|4.5h| 
 |||| 
 |||| 
 
