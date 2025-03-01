@@ -54,13 +54,17 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
-|            Resource name             |                     Resource url                     | Resource description | Supported Methods | Implemented |
-| :----------------------------------: | :--------------------------------------------------: | :------------------: | :---------------: | :---------: |
-|           User Collection            |                    geodata/users                     |                      |                   |             |
-|              User Item               |              geodata/users/<user:user>               |                      |                   |             |
-| Insights Collection by Various Users |              geodata/users/VU/insights               |                      |                   |             |
-|   Insights Collection by User Item   |          geodata/users/<user:user>/insights          |                      |                   |             |
-|      Insight Item by User Item       | geodata/users/<user:user>/insights/<insight:insight> |                      |                   |             |
+
+|            Resource name            |                        Resource url                        | Resource description | Supported Methods | Implemented |
+| :---------------------------------: | :--------------------------------------------------------: | :------------------: | :---------------: | :---------: |
+|           User Collection           |                        /api/users/                         |                      |     GET, POST     |             |
+|              User Item              |                     /api/users/{user}/                     |                      | GET, PUT, DELETE  |             |
+|  Insights Collection by User Item   |                /api/users/{user}/insights/                 |                      |     GET, POST     |             |
+|      Insight Item by User Item      |           /api/users/{user}/insights/{insight}/            |                      | GET, PUT, DELETE  |             |
+| Feedback Collection by Insight Item |      /api/users/{user}/insights/{insight}/feedbacks/       |                      |     GET, POST     |             |
+|    Feedback Item by Insight Item    | /api/users/{user}/insights/{insight}/feedbacks/{feedback}/ |                      | GET, PUT, DELETE  |             |
+|  Feedback Collection by User Item   |                /api/users/{user}/feedbacks/                |                      |        GET        |             |
+|            All Insights             |                       /api/insights/                       |                      |        GET        |             |
 
 
 ---
