@@ -206,10 +206,9 @@ Write a short rationale of how URL converters are used, including your thoughts 
 ---
 
 In this API the following converters are used:
-- <user:user> uses username in url
-- <insight:insight> uses insight uuid in url
-- <feedback:feedback> uses feedback uuid in url
-
+ - <user:user> uses username in url
+ - <insight:insight> uses insight uuid in url
+ - <feedback:feedback> uses feedback uuid in url
 The main trade-off in this implementation is that additional parameters are passed to the resources which may not be used for database manipulation, but it ensures consistency in the implementation if there are a lot of resources.
 ---
 
