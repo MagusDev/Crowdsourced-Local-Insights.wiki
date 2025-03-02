@@ -140,7 +140,11 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
+The main errors encountered:
+- Handling PUT request and UNIQUENESS constraint
+- Resolving model conflicts with test units (uuid, datetime)
+- Resolving converter paths and "Location" header in response
+- Dealing with additional parameters passed to resources from converters (not resolved yet) 
 
 ---
 
@@ -159,7 +163,20 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+The resources implemented ensure that each object in the database is addressable the hierarchy is as bellow:
+* Insights
+* Users
+  * UserItem
+    * Feedbacks
+    * Insights
+      * InsightItem
+        * Feedbacks
+          * FeedbackItem
+
+All the resources utilize standard HTTP requests (GET, POST, PUT, DELETE) and the implementation follows a uniform pattern.
+No data from the client side is stored in order to process the request and every data needed for the processing is delivered in the body and/or headers of the request.
+
+
 
 ---
 
@@ -188,8 +205,12 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+In this API the following converters are used:
+- <user:user> uses username in url
+- <insight:insight> uses insight uuid in url
+- <feedback:feedback> uses feedback uuid in url
 
+The main trade-off in this implementation is that additional parameters are passed to the resources which may not be used for database manipulation, but it ensures consistency in the implementation if there are a lot of resources.
 ---
 
 ### Schema Validation
@@ -205,7 +226,7 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+Schema validation is used for all the models, the most useful schema is for the "user" so far since it has various required fields. For feedback it is also useful to make sure the rating is a number when it is added to the database. 
 
 ---
 
@@ -239,7 +260,8 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: *Write your text here*
+In our implementation authentication is used for editing(PUT) and deletion of the users, the decision is that unauthorized users shouldnt be able to modify other users.
+Since we are storing a username and password a basic HTTPAuth is used. In the process the username and password is sent in the authorization header of the request and the hash is compared with the target user in order to give access. The algorithm also check if the user is admin to give access.
 
 ---
 
@@ -248,7 +270,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |:------: |:----------:|:----------------:|
 |Planning together|Everyone|1.5h| 
 |Modifying project structure and creating resources|Touko|4.5h| 
-|||| 
+|Implemented Feedback, Test Units and Authentication|Mohammad|8h| 
 |||| 
 
 
