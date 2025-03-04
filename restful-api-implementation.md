@@ -270,6 +270,6 @@ Since we are storing a username and password a basic HTTPAuth is used. In the pr
 |Planning together|Everyone|1.5h| 
 |Modifying project structure and creating resources|Touko|4.5h| 
 |Implemented Feedback, Test Units and Authentication|Mohammad|8h| 
-|||| 
+|Studying the requirements and implementation, Hypermedia, MANIFEST.in, setup.py, etc.|Touko|6h| 
 
 
