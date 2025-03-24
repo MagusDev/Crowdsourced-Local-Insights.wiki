@@ -266,11 +266,14 @@ Since we are storing a username and password a basic HTTPAuth is used. In the pr
 ---
 
 ## Resources allocation
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|Planning together|Everyone|1.5h| 
-|Modifying project structure and creating resources|Touko|4.5h| 
-|Implemented Feedback, Test Units and Authentication|Mohammad|8h| 
-|Studying the requirements and implementation, Hypermedia, MANIFEST.in, setup.py, etc.|Touko|6h| 
+|                                       **Task**                                        | **Student** | **Estimated time** |
+|:-------------------------------------------------------------------------------------:|:-----------:|:------------------:|
+|                                   Planning together                                   |  Everyone   |        1.5h        | 
+|                  Modifying project structure and creating resources                   |    Touko    |        4.5h        | 
+|                  Implemented Feedback, Test Units and Authentication                  |  Mohammad   |         8h         | 
+| Studying the requirements and implementation, Hypermedia, MANIFEST.in, setup.py, etc. |    Touko    |         6h         | 
+|                               Implement insignt resouce                               |  Xiru Chen  |         2h         | 
+|                                    Pylint over 90%                                    |  Xiru Chen  |         2h         | 
+|                                 Test case for insight                                 |  Xiru Chen  |         2h         | 
 
 
