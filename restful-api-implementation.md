@@ -55,16 +55,17 @@ A list of all resourcess. Each resource should include its URL, a short descript
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
 
-|            Resource name            |                        Resource url                        | Resource description | Supported Methods | Implemented |
-| :---------------------------------: | :--------------------------------------------------------: | :------------------: | :---------------: | :---------: |
-|           User Collection           |                        /api/users/                         |                      |     GET, POST     |             |
-|              User Item              |                     /api/users/{user}/                     |                      | GET, PUT, DELETE  |             |
-|  Insights Collection by User Item   |                /api/users/{user}/insights/                 |                      |     GET, POST     |             |
-|      Insight Item by User Item      |           /api/users/{user}/insights/{insight}/            |                      | GET, PUT, DELETE  |             |
-| Feedback Collection by Insight Item |      /api/users/{user}/insights/{insight}/feedbacks/       |                      |     GET, POST     |             |
-|    Feedback Item by Insight Item    | /api/users/{user}/insights/{insight}/feedbacks/{feedback}/ |                      | GET, PUT, DELETE  |             |
-|  Feedback Collection by User Item   |                /api/users/{user}/feedbacks/                |                      |        GET        |             |
-|            All Insights             |                       /api/insights/                       |                      |        GET        |             |
+|            Resource name            |                        Resource url                        |                                Resource description                                | Supported Methods | Implemented |
+|:-----------------------------------:| :--------------------------------------------------------: |:----------------------------------------------------------------------------------:| :---------------: |:-----------:|
+|           User Collection           |                        /api/users/                         |               Resource for handling user collection                                                                     |     GET, POST     |      Y      |
+|              User Item              |                     /api/users/{user}/                     |                    Resource for handling individual users                                                                | GET, PUT, DELETE  |      Y      |
+|  Insights Collection by User Item   |                /api/users/{user}/insights/                 | Resource for all the insights created by a user, a simple list without much detail |     GET, POST     |      Y      |
+|          All Insights               |                       /api/insights/                       |      Resource for insights to be displayed on the map. No need to be detailed      |        GET        |      Y      |                          |                                                            |                                                                                                        |                   |             |
+|      Insight Item by User Item      |           /api/users/{user}/insights/{insight}/            |                      Resource for a single insight of a user                       | GET, PUT, DELETE  |      Y      |
+| Feedback Collection by Insight Item |      /api/users/{user}/insights/{insight}/feedbacks/       |      Resource for handling feedback collection by user.                                                                       |     GET, POST     |      Y      |
+|    Feedback Item by Insight Item    | /api/users/{user}/insights/{insight}/feedbacks/{feedback}/ |              Resource for handling feedback item by user and insight.                                                                      | GET, PUT, DELETE  |      Y      |
+|  Feedback Collection by User Item   |                /api/users/{user}/feedbacks/                |               Resource for handling feedback collection by user.                                                                     |        GET        |      Y      |
+
 
 
 ---
@@ -189,7 +190,7 @@ No data from the client side is stored in order to process the request and every
 <bloquote>
 This section lists the additional features that will be graded as part of the API but are not required. In addition to implementing the feature you are also asked to write a short description for each.
 </bloquote>
-
+[uploads](uploads)
 </details>
 
 ### URL Converters
