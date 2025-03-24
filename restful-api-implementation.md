@@ -58,7 +58,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |            Resource name            |                        Resource url                        | Resource description | Supported Methods | Implemented |
 | :---------------------------------: | :--------------------------------------------------------: | :------------------: | :---------------: | :---------: |
 |           User Collection           |                        /api/users/                         |                      |     GET, POST     |             |
-|              User Item              |                     /api/users/{user}/                     |        Delete not implemented, instead user is marked as inactive              | GET, PUT  |             |
+|              User Item              |                     /api/users/{user}/                     |                      | GET, PUT, DELETE  |             |
 |  Insights Collection by User Item   |                /api/users/{user}/insights/                 |                      |     GET, POST     |             |
 |      Insight Item by User Item      |           /api/users/{user}/insights/{insight}/            |                      | GET, PUT, DELETE  |             |
 | Feedback Collection by Insight Item |      /api/users/{user}/insights/{insight}/feedbacks/       |                      |     GET, POST     |             |
