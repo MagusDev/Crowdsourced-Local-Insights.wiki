@@ -185,7 +185,7 @@ For all resources you must cover:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Hypermedia|Touko Kinnunen|6h| 
+|HTTP response methods' logics|Touko Kinnunen|4h| 
 |||| 
 |||| 
