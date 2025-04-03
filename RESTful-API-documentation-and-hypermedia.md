@@ -63,6 +63,8 @@ Include a state diagram of your application, with all the application states. Ea
 
 :pencil2: *Draw here your state machine diagram*
 
+![alt text](uploads/448d6edbd82d4784e9aff04dcbb1c60c/geodata_hypermedia_states.png)
+
 ---
 ## Hypermedia implementation 
 
