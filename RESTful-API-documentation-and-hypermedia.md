@@ -195,5 +195,5 @@ For all resources you must cover:
 |HTTP response methods' logics|Touko Kinnunen|8h| 
 |Swagger Documentation|Xiru Chen |5h| 
 |Swagger Documentation updates for hypermedia |Xiru Chen |5h| 
-|||| 
-|||| 
+|Authentication and caching|Mohammad Abaeiani|3h| 
+|Testing and debugging hypermedia|Mohammad Abaeiani|6h| 
