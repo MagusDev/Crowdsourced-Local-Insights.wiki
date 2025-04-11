@@ -123,7 +123,11 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
+Major errors solved by testing:
+- Naming inconsistencies between database and API
+- Routing problems due to change of endpoints
+- Authorization problems for Insight and Feedback modification
+- Admin user handling
 
 ---
 ## Justification on Hypermedia Implementation
