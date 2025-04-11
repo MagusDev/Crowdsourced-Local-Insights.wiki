@@ -174,7 +174,12 @@ The resources implemented ensure that each object in the database is addressable
         * Feedbacks
           * FeedbackItem
 
-All the resources utilize standard HTTP requests (GET, POST, PUT, DELETE) and the implementation follows a uniform pattern.
+All the resources utilize standard HTTP requests (GET, POST, PUT, DELETE).
+In all resources implemented:
+- GET returns the requested data without modifying
+- POST adds a new item to the collection
+- PUT changes the data within the item
+- DELETE deletes the target resource  
 No data from the client side is stored in order to process the request and every data needed for the processing is delivered in the body and/or headers of the request.
 
 
