@@ -180,7 +180,7 @@ For all resources you must cover:
 
 
 :pencil2: <em>Put the link to your API documentation here</em>
-
+[http://127.0.0.1:5000/apidocs](http://127.0.0.1:5000/apidocs)
 
 ---
 
@@ -189,5 +189,7 @@ For all resources you must cover:
 |:------: |:----------:|:----------------:|
 |Hypermedia|Touko Kinnunen|8h| 
 |HTTP response methods' logics|Touko Kinnunen|8h| 
+|Swagger Documentation|Xiru Chen |5h| 
+|Swagger Documentation updates for hypermedia |Xiru Chen |5h| 
 |||| 
 |||| 
