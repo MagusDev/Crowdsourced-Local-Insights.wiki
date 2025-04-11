@@ -150,6 +150,9 @@ Mason is chosen as hypermedia type for this application, since it is
 - Clean and flexiable. Based on JSON and with hypermedia support
 - Can define links and actions like self, profile, edit, delete
 - No hardcoded url, new control can be added later without breaking existing one
+
+Below are custom link relations, since IANA offers some general relations but has no existing relation to match these requirements.
+
 ![namespace](https://github.com/user-attachments/assets/df09fb79-548b-4edb-b794-dac665f1ad12)
 
 ---
