@@ -142,6 +142,10 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 :pencil2: <em>Write your text here </em>
 
+Mason is chosen as hypermedia type for this application, since it is
+- Clean and flexiable. Based on JSON and with hypermedia support
+- Can define links and actions like self, profile, edit, delete
+- No hardcoded url, new control can be added later without breaking existing one
 
 ---
 
