@@ -180,6 +180,7 @@ In all resources implemented:
 - POST adds a new item to the collection
 - PUT changes the data within the item
 - DELETE deletes the target resource  
+
 No data from the client side is stored in order to process the request and every data needed for the processing is delivered in the body and/or headers of the request.
 
 
