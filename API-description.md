@@ -307,6 +307,14 @@ This website uses location-based reports for street related problems (Like pavin
 
 ---
 
+## Use of AI
+
+---
+
+:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+
+---
+
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|

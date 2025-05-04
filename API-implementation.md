@@ -23,11 +23,11 @@ In this section you must implement a RESTful API. <strong>The minimum requiremen
 ---
 <details>
 <summary>
-:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 20 points)</strong>
+:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 21 points)</strong>
 </summary>
 
 <bloquote>
-You can get a maximum of 20 points after completing this section. More detailed evaluation is provided in the evaluation sheet in Lovelace.
+You can get a maximum of 21 points after completing this section. More detailed evaluation is provided in the evaluation sheet in Lovelace.
 </bloquote>
 
 </details>
@@ -268,6 +268,14 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 In our implementation authentication is used for editing(PUT) and deletion of the users, the decision is that unauthorized users shouldnt be able to modify other users.
 Since we are storing a username and password a basic HTTPAuth is used. In the process the username and password is sent in the authorization header of the request and the hash is compared with the target user in order to give access. The algorithm also check if the user is admin to give access.
+
+---
+
+## Use of AI
+
+---
+
+:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
 ---
 
