@@ -311,8 +311,8 @@ This website uses location-based reports for street related problems (Like pavin
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Brainstorming| everyone|1h| 
+|Finding similar APIs|Xiru & Mohammad|1.5h| 
+|Writing API description and main concepts|Xiru|2h| 
+|Writing use cases and related work|Mohammad|1.5h| 
 |||| 
