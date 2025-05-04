@@ -1,9 +1,8 @@
-|**Programmable Web Project** <br/>   *Spring 2025*||
-|:--------------------------------------: |:----| 
-|**Group Number**|     |                        
-|**Project title** |    |                       
-|Author 1 name|         |                 
-|Author 2 name|         |                
-|Author 3 name|         |                   
-|Author 4 name|         |                               
-|Evaluation mode |      |                   
+| **Programmable Web Project** <br/> _Spring 2025_ |                                 |
+| :----------------------------------------------: | :------------------------------ |
+|                 **Group Number**                 |                                 |
+|                **Project title**                 | Crowdsourced local insights API |
+|                  Author 1 name                   | Xiru Chen                       |
+|                  Author 2 name                   | Touko Kinnunen                  |
+|                  Author 3 name                   | Mohammad Abaeiani               |
+|                 Evaluation mode                  | multiple deliverables           |
