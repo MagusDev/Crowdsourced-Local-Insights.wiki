@@ -182,7 +182,7 @@ This model includes the information about the feedback and connection to the ins
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Database design|Everyone together|4h| 
-|User table implementation|Touko|1.5h| 
+|User table implementation|Touko|1.5h|
+|Feedback table implementation|Mohammad|1h| 
+|Insights table implementation|Xiru|1.5|  
 |Final checks|Touko|0.5h| 
-|||| 
-|||| 
