@@ -63,7 +63,15 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+Our client is a web service which provides users with the ability to add/edit/delete insights and feedbacks on insights while they are logged in to the service. it provides a map interface with the insights placed on it as markers and a side panel which shows the details of insights when user opens them.
+The functionality Provided by the API includes:
+- User registration
+- A map for displaying insights as marks (using external geoapifi API)
+- Add, edit, and delete insights
+- Filter insights by map area
+- View detailed information for each insight
+- Submit and view feedback with ratings for insights
+- Update and delete feedback
 
 ---
 
@@ -85,6 +93,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 
 :pencil2: *Draw your diagram here including a discussion of use cases*
+![image](https://github.com/user-attachments/assets/ff775eb5-3d35-4f41-8997-d170e5cc767c)
 
 ---
 
@@ -106,6 +115,8 @@ Draw a diagram of the client layout. Students can use any software they want to 
 ---
 
 :pencil2: *Add your diagrams here*
+![image](https://github.com/user-attachments/assets/33baf8da-f665-4a15-9acf-e65d7728efb8)
+
 
 ---
 
@@ -126,6 +137,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: *Add your diagrams here*
+![image](https://github.com/user-attachments/assets/0e530fc5-f305-4f48-ac08-297457f3a49b)
+
 
 ## Client implementation
 
