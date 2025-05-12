@@ -76,6 +76,12 @@ API:
 - Make sure basic apis for workflow are implemented: Some important APIs are not implemented, for e.g. login, and by far we only implemented registration, so inorder to call apis that required user token, we have to register a new user each time to get user token
 - Additional functional api logic :Some logic we didn't implement from api side, like calculate average score of insights, so it always return null from backend, later we added calculation from frontend
 - Testing should cover more files: We have test for resources, but other files are not covered, we can extend this to all important files
+
+Client:
+- Using hypermedia and schema in Angular: We tried one api call sing related url returned from other requests, but we haven't figure out a best practice to use hypermedia for all api call in Angular, and this should be considered in the future. Schema is also not used and we have our own validation and types from client side.
+- Continue implement features: User related features like login, admin, user profile view, delete, edit, and map related featres like advanced search for insights on map are not implemented yet 
+
+
 ---
 
 ## Lessons learnt
