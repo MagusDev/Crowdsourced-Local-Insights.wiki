@@ -121,9 +121,7 @@ Comment where you encountered the main difficulties while doing your project wor
 </summary>
 
 <bloquote>
-*  Exercise and prroject progress are well designed, once a new exercise is done, we can apply the skill in our project
-*  Instruction is clear and informative, but there are some actions (like sending email to get cert) that mentioned to be done during some exercises and this information is burried in the massive instructions, if this could be mentioned in the very begining it would be good (though some require pre requisit like first generate csr then send email, but still good to mention at begining so student may have this in mind and plan properly). 
-* Some exercise is really long, and can be split into two relatively small exercises, keep the overall ddl same but add a intermedium ddl for one of them so students can better plan it (for example, exercise 3, making api available, we can seperate documentation and deployment into two exercises )
+
 
 
 </bloquote>
@@ -133,6 +131,9 @@ Comment where you encountered the main difficulties while doing your project wor
 ---
 
 :pencil2: *Write here your text*
+*  Exercise and prroject progress are well designed, once a new exercise is done, we can apply the skill in our project
+*  Instruction is clear and informative, but there are some actions (like sending email to get cert) that mentioned to be done during some exercises and this information is burried in the massive instructions, if this could be mentioned in the very begining it would be good (though some require pre requisit like first generate csr then send email, but still good to mention at begining so student may have this in mind and plan properly). 
+* Some exercise is really long, and can be split into two relatively small exercises, keep the overall ddl same but add a intermedium ddl for one of them so students can better plan it (for example, exercise 3, making api available, we can seperate documentation and deployment into two exercises )
 
 ---
 
