@@ -111,6 +111,7 @@ Comment where you encountered the main difficulties while doing your project wor
 ---
 
 In the parts I've done the most difficult one was to deal with authentication and design a workflow which can be tested and implemented in the client without breaking the rest principles (preserving the statelessness).
+
 I also designed most of the test units which was not difficult by itself but when it came to testing certain parts of application like hypermedia it got a bit tough and there were parts of the application which was not covered no matter what we tried.
 easiest part of the project was designing the database and working with ORM which was just turning a model table into code.
 
@@ -143,7 +144,7 @@ The project itself was well designed and demanded to implement the best practice
 
 ---
 
-In some parts which were not related to API itself I used GitHub copilot using Claude sonnet 3.7 to generate some configurations(like dockerfile, nginx config and supervisord config), In other parts of the project it was mainly used for debugging and spotting the source problem for the code but I fixed it myself.
+In some parts which were not related to API itself I used GitHub copilot using Claude sonnet 3.7 to generate some configurations(like dockerfile, nginx config and supervisord config), In other parts of the project it was mainly used for debugging and spotting the source problem for the code but I fixed the bugs myself.
 It was also used to do some repetitive tasks like generating unit test templates which were modified heavily to have high coverage over the application
 
 ---
