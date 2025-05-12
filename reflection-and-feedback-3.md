@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+Touko
 
 ---
 ## Future Work
@@ -66,8 +66,11 @@ Explain how you would improve your RESTful API and your client application. Try 
 ---
 
 
+As we progressed through the project, we identified several improvements and additional features that could be addressed in the future. On the API side, it would be valuable to provide better user authentication (proper login and token management, instead of relying on registration each time to obtain a token). There could be also some improvements in the backend logic, like calculating and returning the average score for insights, which is currently handled on the client side.
 
-:pencil2: *Write here your text*
+Testing coverage could be improved.
+
+On the client side hypermedia and schema usage could be integrated. Features like user management (login, profile management, and administration), as well as advanced search and filtering on the map, still could be implemented. Code quality and documentation could be somehow improved a bit.
 
 ---
 
@@ -87,7 +90,10 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+One of the key lessons learned is the importance of balancing the project scope with the available time and course requirements including communication and project planning with the team. Maybe narrowing our focus to fewer resources would have allowed us to go deeper, have more time and deliver a more polished outcome.
+
+We also learned that while dividing tasks can speed up progress, it sometimes leads to duplicated or conflicting efforts—especially when working on shared parts like documentation or hypermedia. Collaborative planning and regular check-ins could help avoid wasted work and improve consistency. 
+
 
 ---
 
@@ -108,7 +114,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+Overall, the project was challenging but rewarding. The easiest part for me was working with the database models and setting up the initial API structure using the tools introduced in the course. The most challenging part was dealing with hypermedia design, that took a lot of time. Designing a usable and meaningful hypermedia system took much longer than expected.
 
 ---
 
@@ -128,7 +134,9 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+The course provided a well-structured progression from basic API design to more advanced topics like hypermedia and client integration. The early exercises were very practical and introduced valuable tools and concepts that were directly applicable to our project. However, the later exercises were more difficult and time consuming. Maybe by splitting those last exercises could help with the time management.
+
+Some information were hard to find after doing the exercise because there is so much information in one exercise. Overall, the course provided a good foundation, and the step-by-step project structure helped us understand how to build a real-world web system.
 
 ---
 
@@ -137,6 +145,8 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+
+ChatGPT to correct English spelling and writing style.
 
 ---
 
