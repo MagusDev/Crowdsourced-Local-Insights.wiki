@@ -374,5 +374,5 @@ Client: Copilot is used for below implementations
 |Deployment|Mohammad|5h| 
 |Client implementation|Xiru|25h| 
 |Client documentation|Mohammad|2h| 
-|||| 
-|||| 
+|Going through the implemention| Touko |1h| 
+|Checking CSC settings|Touko|1h| 
