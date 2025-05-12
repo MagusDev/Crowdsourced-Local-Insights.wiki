@@ -133,9 +133,8 @@ Easiest Difficulty:
 - Documentation using flasgger : we have 22 methods (get, put, post, delete) overall and we have to provide detailed documentation for all of them. 
 I used doc generator which is mentioned in the exercise to call api and get response to display as examples in documentation, which saved some time.
 
-Hardest Difficulty:
-
-- Hypermedia and its usage: Our API is a lot and relations between APIs is massive. It takes lots of time to figure out these and even after implementation we find some of them were well designed, for e.g. we should be able to get all feedbaks under one insight, but we designed all feedback apis under user. Also our schema mentioned some required field but some required field we originally designed like user phone number for user is missing from schema and code. We need to check really carefully when making the big hypermedia changes. Also once api is ready, I choosed Angular for  it's rich component library support for UI, but I had problems on the best practice to use the schema and url our hypermedia api provided in Angular. It still take time to investigate and refer to existing systems.
+Other Difficulty:
+- There’s no difficulties that are really challenging, but we do spent a lot of time on linting, testing. For testing some assertions report errors and we figured out that was because there were something wrong with our method implementation so the expected result was never returned correctly. And we keep testing work after ever big changes and every time we find some new problems, it take time to debug but it helps us fixed existing potential issues. For linting there are also some issues like cycle dependency we have to fix but in some tricky way.
 
 
 ## Comments about the course
