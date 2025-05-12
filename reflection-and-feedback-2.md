@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+Mohammad Abaeiani
 
 ---
 ## Future Work
@@ -65,9 +65,11 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
-
-
-:pencil2: *Write here your text*
+While developing the client we encountered some issues which we could improve later in the API, these include:
+- exposing a public identifier instead of id for the insight and feedback resources
+- Improving authentication mechanism to support login with time limited tokens
+- testing image handling and adding this to the client
+- Adding user management to the client application
 
 ---
 
@@ -87,7 +89,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+I would limit the number of resources we implemented, while having more resources than the course needed helped us get closer to our desired product it was not easy to cover everything implemented with the course scope(test coverage, code quality, client coverage, etc.) and it got time consuming for no reason.
 
 ---
 
@@ -108,7 +110,9 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+In the parts I've done the most difficult one was to deal with authentication and design a workflow which can be tested and implemented in the client without breaking the rest principles (preserving the statelessness).
+I also designed most of the test units which was not difficult by itself but when it came to testing certain parts of application like hypermedia it got a bit tough and there were parts of the application which was not covered no matter what we tried.
+easiest part of the project was designing the database and working with ORM which was just turning a model table into code.
 
 ---
 
@@ -128,7 +132,10 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+The course started incredibly, and the first two exercises were well designed and gave lots of knowledge about how API works and how REST APIs are designed and introducing great tools and concepts to launch our own API. But on the other hand, the last two exercises were not so well designed, and they were dependent on stuff which were out of our control, and it made them frustrating to complete without gaining much knowledge for those parts.
+The last exercises also did not overlap well with the course project scope, while they introduced some concepts they didn't go deep in any of them, If I were to redesign them, I would choose just a few concepts and introduced them more deeply (like security concerns) and made them easy to test locally without depending on external sources.
+
+The project itself was well designed and demanded to implement the best practices of a web program and the progression was also well designed and showed how to implement a system step by step
 
 ---
 
@@ -136,7 +143,8 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+In some parts which were not related to API itself I used GitHub copilot using Claude sonnet 3.7 to generate some configurations, In other parts of the project it was mainly used for debugging and spotting the source problem for the code but I fixed it myself.
+It was also used to do some repetitive tasks like generating unit test templates which were modified heavily to have high coverage over the application
 
 ---
 
