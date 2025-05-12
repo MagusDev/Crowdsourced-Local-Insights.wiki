@@ -143,7 +143,7 @@ The project itself was well designed and demanded to implement the best practice
 
 ---
 
-In some parts which were not related to API itself I used GitHub copilot using Claude sonnet 3.7 to generate some configurations, In other parts of the project it was mainly used for debugging and spotting the source problem for the code but I fixed it myself.
+In some parts which were not related to API itself I used GitHub copilot using Claude sonnet 3.7 to generate some configurations(like dockerfile, nginx config and supervisord config), In other parts of the project it was mainly used for debugging and spotting the source problem for the code but I fixed it myself.
 It was also used to do some repetitive tasks like generating unit test templates which were modified heavily to have high coverage over the application
 
 ---
