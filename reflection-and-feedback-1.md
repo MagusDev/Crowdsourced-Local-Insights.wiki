@@ -172,7 +172,7 @@ Hardest Difficulty:
 ## Resources allocation
 |**Task** |**Estimated time**|
 |:------: |:----------------:|
-|||| 
+|Reflection| 2h|| 
 |||| 
 |||| 
 |||| 
