@@ -366,8 +366,8 @@ The configuration files for supervisord and nginx for the deployment were genera
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Deployment|Mohammad|5h| 
+|Client implementation|Xiru|25h| 
+|Client documentation|Mohammad|2h| 
 |||| 
 |||| 
