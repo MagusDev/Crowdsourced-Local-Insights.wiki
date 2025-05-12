@@ -49,6 +49,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 :pencil2: *Write the name of the student that wrote this section*
+
 Xiru Chen
 
 ---
@@ -71,6 +72,10 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2: *Write here your text*
 
+API:
+- Make sure basic apis for workflow are implemented: Some important APIs are not implemented, for e.g. login, and by far we only implemented registration, so inorder to call apis that required user token, we have to register a new user each time to get user token
+- Additional functional api logic :Some logic we didn't implement from api side, like calculate average score of insights, so it always return null from backend, later we added calculation from frontend
+- Testing should cover more files: We have test for resources, but other files are not covered, we can extend this to all important files
 ---
 
 ## Lessons learnt
