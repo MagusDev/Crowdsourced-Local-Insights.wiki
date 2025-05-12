@@ -35,7 +35,8 @@ Reflection is individual, so each student must fill his/her own reflection secti
 <bloquote>
 You can get a maximum of 5 points after completing the Analysis and Reflection section. More information in Lovelace return box for Final deadline.
 </bloquote>
-
+- Exercise and prroject progress are well designed, once a new exercise is done, we can apply the skill in our project
+- Instruction is clear and informative, but there are some actions (like sending email to get cert) that mentioned to be done during some exercises and this information is burried in the massive instructions, if this could be mentioned in the very begining it would be good (though some require pre requisit like first generate csr then send email, but still good to mention at begining so student may have this in mind and plan properly). 
 </details>
 
 ---
