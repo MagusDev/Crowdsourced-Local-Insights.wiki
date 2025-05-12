@@ -102,6 +102,9 @@ Discuss in this section the things that you would have done differently if you s
 
 :pencil2: *Write here your text*
 
+- Better collaboration - Since most of the time we split parts of the task and implemented individually, personally I did't contribute much on hypermedia part, and when I did documentation part I did twice - one without hypermedia change and one with hyper media change, which wasted lots of time. It's not always a good idea to split task and implement individually, some task is better to first discuss together. 
+
+
 ---
 
 
@@ -124,6 +127,15 @@ Comment where you encountered the main difficulties while doing your project wor
 :pencil2: *Write here your text*
 
 ---
+
+Easiest Difficulty:
+- Documentation using flasgger : we have 22 methods (get, put, post, delete) overall and we have to provide detailed documentation for all of them. 
+I used doc generator which is mentioned in the exercise to call api and get response to display as examples in documentation, which saved some time.
+
+Hardest Difficulty:
+
+- Hypermedia and its usage: Our API is a lot and relations between APIs is massive. It takes lots of time to figure out these and even after implementation we find some of them were well designed, for e.g. we should be able to get all feedbaks under one insight, but we designed all feedback apis under user. Also our schema mentioned some required field but some required field we originally designed like user phone number for user is missing from schema and code. We need to check really carefully when making the big hypermedia changes. Also once api is ready, I choosed Angular for  it's rich component library support for UI, but I had problems on the best practice to use the schema and url our hypermedia api provided in Angular. It still take time to investigate and refer to existing systems.
+
 
 ## Comments about the course
 <details>
