@@ -80,6 +80,7 @@ API:
 Client:
 - Using hypermedia and schema in Angular: We tried one api call sing related url returned from other requests, but we haven't figure out a best practice to use hypermedia for all api call in Angular, and this should be considered in the future. Schema is also not used and we have our own validation and types from client side.
 - Continue implement features: User related features like login, admin, user profile view, delete, edit, and map related featres like advanced search for insights on map are not implemented yet 
+- Improve code quality with ESlint: We used ESlint to check ts file quality from front end but still some issue not resolved, like we need to give specific type for every variable and still some types we're using any as type, which should be defined in the future
 
 
 ---
