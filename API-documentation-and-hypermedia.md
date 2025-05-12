@@ -216,4 +216,4 @@ For all resources you must cover:
 | Swagger Documentation updates for hypermedia |     Xiru Chen     |         5h         |
 |          Authentication and caching          | Mohammad Abaeiani |         3h         |
 |       Testing and debugging hypermedia       | Mohammad Abaeiani |         6h         |
-|                  Hypermedia                  |  Touko Kinnunen   |         8h         |
+|                  Hypermedia                  |  Touko Kinnunen   |         3h         |
