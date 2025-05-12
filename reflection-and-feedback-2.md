@@ -110,7 +110,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-In the parts I've done the most difficult one was to deal with authentication and design a workflow which can be tested and implemented in the client without breaking the rest principles (preserving the statelessness).
+In the parts I've done the most difficult one was to deal with authentication and design a workflow which can be tested and implemented in the client without breaking the REST principles (preserving the statelessness).
 
 I also designed most of the test units which was not difficult by itself but when it came to testing certain parts of application like hypermedia it got a bit tough and there were parts of the application which was not covered no matter what we tried.
 easiest part of the project was designing the database and working with ORM which was just turning a model table into code.
@@ -133,10 +133,10 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-The course started incredibly, and the first two exercises were well designed and gave lots of knowledge about how API works and how REST APIs are designed and introducing great tools and concepts to launch our own API. But on the other hand, the last two exercises were not so well designed, and they were dependent on stuff which were out of our control, and it made them frustrating to complete without gaining much knowledge for those parts.
-The last exercises also did not overlap well with the course project scope, while they introduced some concepts they didn't go deep in any of them, If I were to redesign them, I would choose just a few concepts and introduced them more deeply (like security concerns) and made them easy to test locally without depending on external sources.
+The course started incredibly, and the first two exercises were well designed and gave lots of knowledge about how API works and how REST APIs are designed and introducing great tools and concepts to launch our own API. But on the other hand, the last two exercises became demanding and they were dependent on stuff which were out of our control.
+A beneficial change would be to make the exercises easy to test locally or on the platforms accessible to students(like self hosted csc services) without depending on external sources.
 
-The project itself was well designed and demanded to implement the best practices of a web program and the progression was also well designed and showed how to implement a system step by step
+The project itself was well designed and demanded to implement the best practices of a web program and the progression was also smooth and showed how to implement a system step by step
 
 ---
 
